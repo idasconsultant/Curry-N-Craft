@@ -195,7 +195,7 @@ var GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdLKV6dCFcJx-xiz
   var wrap = document.getElementById('formWrap');
   if (GOOGLE_FORM_URL) {
     var f = document.createElement('iframe');
-    f.src = GOOGLE_FORM_URL; f.title = 'Contact form'; f.loading = 'lazy'; f.width='400'; f.height='400'; 
+    f.src = GOOGLE_FORM_URL; f.title = 'Contact form'; f.loading = 'lazy'; f.width='100'; f.height='400'; 
     f.textContent = 'Loading…';
     wrap.appendChild(f);
   } else {
